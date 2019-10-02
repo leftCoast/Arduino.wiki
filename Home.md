@@ -17,4 +17,4 @@ Lets assume you have an Arduino UNO. This is, currently, where people starting o
 
 The code in LC_baseTools all runs (fits) wonderfully on UNOS. You'll need to grok this to use any of the rest of this stuff, so we'll start there.
 
-LC_baseTools
+[LC_baseTools](https://github.com/leftCoast/Arduino/wiki/LC_baseTools)
