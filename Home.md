@@ -1,3 +1,5 @@
+# Seems that this is the All things Arduino page here..
+
 Lets see.. What would people be looking for when they run across this?
 
 The Left Coast Arduino toolkit, what is it?
