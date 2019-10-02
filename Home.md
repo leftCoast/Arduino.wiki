@@ -13,4 +13,8 @@ The toolkit your looking at here is what I created to make programming Arduions 
 Lets assume you have an Arduino UNO. This is, currently, where people starting out with Arduinos find themselves. So you have an UNO and your looking for some tools to make life easier.
 
 
-**EVERYTHING** in here is based on the library : LC_BaseTools
+**EVERYTHING** in here is based on the library : LC_baseTools
+
+The code in LC_baseTools all runs (fits) wonderfully on UNOS. You'll need to grok this to use any of the rest of this stuff, so we'll start there.
+
+LC_baseTools
