@@ -11,4 +11,4 @@ In the beginning..
 Lets assume you have an Arduino UNO. This is, currently, where people starting out with Arduinos find themselves. So you have an UNO and your looking for some tools to make life easier.
 
 
-all founded on LC_BaseTools.
+EVERYTHING in here is based on : LC_BaseTools
