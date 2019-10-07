@@ -6,9 +6,7 @@ There are so many times, when working with code, you want something to blink an 
 
 Well actually, there is one caveat. You have to include a call to idle(); in your loop() method. idle() is what allows things that "run in the background" to run in the background. More on that later.
 
-### Calls and usage:
-
-Lets have a look at blink's constructor.
+### Constructor.
 
 `
 blinker(int inPin=defPin,float inOnMs=defOnMs,float inPeriodMs=defPeriodMs,bool inInverse=false);
