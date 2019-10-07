@@ -23,7 +23,7 @@ inPeriodMs : Total time in milliseconds summing both on and off times in millise
 inInverse : If your LED comes on when you ground the LED pin instead of putting power to it, set this to "true".
 
 
-### The other methods..
+### Other methods..
 
 `
 void setInverse(bool inInverse)
