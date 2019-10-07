@@ -2,9 +2,9 @@
 
 ## Abstract:
 
-Like I seem to be saying over and over, we're human. And, being human, we make mistakes. There is not a lot of debugging options for Arduinos. The main tool people are currently using is to send out stuff to the serial monitor. This has its drawbacks though. First its a lot of typing. Seriously this starts being an issue. But a bigger issue is that, on some of the faster processors (teensy 3.2 for example), the processor can crash and shut down before the text gets to the monitor. So you really have a tough time figuring out what went wrong and where it went wrong. What you really want is for it to actually stop somewhere and reliably tell you what's going on. This is what debug was written to address. 
+Like I seem to be saying over and over, we're human. And, being human, we make mistakes. There is not a lot of debugging options for Arduinos. The main tool people are currently using is to send out stuff to the serial monitor. This has its drawbacks though. First its a lot of typing. Seriously this starts being an issue. But a bigger issue is that, on some of the faster processors (teensy 3.2 for example), the processor can crash and shut down before the text gets to the monitor. So you really have a tough time figuring out what went wrong and where it went wrong. What you really want is for it to actually stop somewhere and reliably tell you what's going on. These are the issues that debug was written to address. 
 
-Currently debug is quite a "new" class and I"m thinking it's still in its formative stage. So this documentation may lag behind reality for awhile.
+Currently debug is quite a "new" class and it's still in its formative stages. So this documentation may lag behind reality for awhile.
 
 
 ### Constructors.
