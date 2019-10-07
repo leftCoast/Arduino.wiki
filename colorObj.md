@@ -256,4 +256,4 @@ colorObj Map(double inVal);
 As in the basic color mapper above, it takes a numeric value, and it returns the corresponding color. The big difference here is that the value you input is NOT constrained to 0..100 pecent. It uses the units you choose and can be any value you want.  
 
 ## NOTE on mappers in general.  
-If you try to map a value that's out of range, its not a big issue. If its larger than the mapping range the mapper will return the value for the largest range. If its smaller than the smallest range, it'll return the value for the smallest range.
+If you try to map a value that's out of range, its not a big issue. If its larger than the mapping range, the mapper will return the value for the largest range. If its smaller than the smallest range, it'll return the value for the smallest range.
