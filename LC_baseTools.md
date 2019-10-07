@@ -4,7 +4,7 @@ What do we have in here today?
 
 [blinker](https://github.com/leftCoast/Arduino/wiki/blinker) - Originally a quickie for auto-blinking an LED without delay. This has been subsequently used in a bunch of different non-LED applications that wanted a timed boolean.
 
-colorObj - Insanely handy and used EVERYWHERE in the library for passing around and manipulating colors.
+[colorObj](https://github.com/leftCoast/Arduino/wiki/colorObj) - Insanely handy and used EVERYWHERE in the library for passing around and manipulating colors.
 
 debug - Basically just an easy way to add Serial.print() trace lines to code. Also can stop the code.
 
