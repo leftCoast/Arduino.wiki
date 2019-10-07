@@ -35,44 +35,52 @@ color16 is a special way to describe a color in 16 bits (2 bytes). You do loose 
 colorObj(void)
 `
 
-This is the "I don't care what color, just allocate some room" constructor. Very handy for grabbing a "blank" color to use as a receptacle for building a color. 
+This is the "I don't care what color, just allocate some room" constructor. Very handy for grabbing a "blank" color to use as a receptacle for building a new color. 
+
+
+### Starting points.
+
+`
+//								Red,Grn,blu
+#define	LC_BLACK			  0,  0,  0
+#define	LC_CHARCOAL		 50, 50, 50		// NEED TO BE ADDED TO SWITCH STATEMENT!!
+#define	LC_DARK_GREY	140,140,140
+#define	LC_GREY			185,185,185		// NEED TO BE ADDED TO SWITCH STATEMENT!!
+#define	LC_LIGHT_GREY	250,250,250
+#define	LC_WHITE   		255,255,255
+
+#define	LC_RED     		255,  0,  0
+#define	LC_PINK   		255,130,208
+
+#define	LC_GREEN   		  0,255,  0
+#define	LC_DARK_GREEN    0, 30,  0
+#define	LC_OLIVE   		 30, 30,  1
+
+#define	LC_BLUE    		  0,  0,255
+#define	LC_LIGHT_BLUE	164,205,255
+#define	LC_NAVY   		  0,  0, 30
+
+#define	LC_PURPLE   	140,  0,255
+#define	LC_LAVENDER    218,151,255
+#define	LC_ORANGE   	255,128,  0
+
+#define	LC_CYAN    		  0,255,255
+#define	LC_MAGENTA 		255,  0,255
+#define	LC_YELLOW  		255,255,  0
+`
+
+Yes! I used #define. Hahahaha!!! They said I was crazy. It's THEM that are crazy!
+
+Anyway..
+
+These are a set of handy starting points for building colors. They are #defines in a way that they pplug directly into the standard primary constructor. 
+
+For example:
+`
+colorObj aColor(LC_LIGHT_BLUE);
+`
+
+And now aColor is holding a light blue color.
 
 
 ### Other methods..
-
-`
-void setInverse(bool inInverse)
-`
-
-This call sets either using power or ground to switch on the LED. Typically this is set in the constructor and the user doesn't ever need to call this implicitly.
-
-`
-void setLight(bool onOff)
-`
-
-Turn the LED on or off. Again, this is used by the object and not typically called by the user. Its there if you want it. Or, if someone wants to override it and do something else.
-
-`
-void setBlink(bool onOff)
-`
-
-Starts or stops the blinker. Used quite frequently by the user for turning the blinking on and off.
-
-`
-bool	blinking();
-`
-
-Returns the running state of the blinker. Is it running or not?
-
-
-`
-void setTimes(float inOnMs, float inPeriodMs)
-`
-
-Used for changing the times of the blinker. Slower, faster, longer shorter. Very handy for dynamic blinking.
-
-`
-void	idle(void)
-`
-
-Because blinker inherits idler, it has an idle method. This is where everything happens in the background.
