@@ -235,7 +235,7 @@ And really that's how easy it is to use. Also notice that we give a 10 RPM sprea
 `
 colorMultiMap(void);
 `  
-These is only this one. colorMultiMap objects are created as blanks. The colors are added in after the fact.  
+There is only this one. colorMultiMap objects are created as blanks. The color information is added in after the fact.  
 
 
 ### Other methods..  
@@ -243,17 +243,17 @@ These is only this one. colorMultiMap objects are created as blanks. The colors 
 `
 void addColor(double inX, colorObj* color);
 `  
-Add a color at a numeric point. The number can be anything. Typically you use the units your want to work in. Degrees C, RPM, Moisture.. Whatever you like. The color is what color corresponds to that numeric value. You can add as many value/color pairs as you need by calling this method repeatedly with each set of values.  
+Add a color at a numeric point. The number can be anything. Typically you use the units your want to work in. Degrees C, RPM, Moisture.. Whatever you like. The color is what color corresponds to that numeric value. You can add as many value/color pairs as you need, by calling this method repeatedly with each set of values.  
 
 `
 void clearMap(void);
 `  
-Clear a color mapper of all value pairs. Used if you want to completely change a color map with a new set of values.  
+Clear a color mapper of all value pairs. Used if you want to completely change a color map for a new set of color information.  
 
 `
 colorObj Map(double inVal);
 `  
-As in the basic color mapper above, you put in your numeric value and it returns the corresponding color. The big difference here is that the value you input is NOT constrained to 0..100 pecent. It uses the units you choose and can be any value you want.
+As in the basic color mapper above, it takes a numeric value, and it returns the corresponding color. The big difference here is that the value you input is NOT constrained to 0..100 pecent. It uses the units you choose and can be any value you want.  
 
 ## NOTE on mappers in general.  
 If you try to map a value that's out of range, its not a big issue. If its larger than the mapping range the mapper will return the value for the largest range. If its smaller than the smallest range, it'll return the value for the smallest range.
