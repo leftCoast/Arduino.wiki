@@ -92,7 +92,7 @@ For example :
 `
 aColor.blend(&black,50);
 `  
-This will blend 50% of the color black inti aColor making it just that much darker.  
+This will blend 50% of the color black into aColor making it, just that much darker.  
 
 
 ### Other methods..
@@ -150,7 +150,7 @@ Creates a new color my mixing the current color with the mix percent of the inpu
 `
 void blend(colorObj* mixinColor,byte mixPercent);
 `  
-Blend the mix percent of the inputted color into the current color changing the current color into a new color. This one is probably the most popular call in the entire library. This is also the foundation to color mappers. Color mappers are so insanely handy.. You'll have to sit down and have a coffee break just to get over the amazement!
+Blend the mix percent of the inputted color into the current color changing the current color into a new color. This one is probably the most popular call in the entire library. This is also the foundation to color mappers. Color mappers are so insanely handy.. You'll have to sit down and take a few deep breaths, just to get over the amazement!
  
 `   
 void printRGB(void);  
