@@ -9,7 +9,9 @@ Well actually, there is one caveat. You have to include a call to idle(); in you
 ## Calls and usage:
 
 Lets have a look at blink's constructor.
+
 `
 blinker(int inPin=defPin,float inOnMs=defOnMs, float inPeriodMs=defPeriodMs,bool inInverse=false);
 `
+
 Everything that can be passed in has defaults. Meaning you can just call this without any parameters and it'll just work. Actually it will blink pin 13, the usual pin number that Arduinos have their built in LED attached to .
