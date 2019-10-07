@@ -17,21 +17,22 @@ Debug only has this one blank constructor. And, it actually does nothing. Its ju
 `
 extern debug db;
 `  
-This is the global that it created.  
+The global that it creates.  
 
 ### Other methods.  
 
 `
 void  trace(char* message,bool hold=true);
 `  
-This version of trace outputs your message string to the serial monitor. Then it will optionally hold the process at that point in your code by waiting for an inputted character from the serial port. Typing a return into the serial monitor allows the program to continue execution. All the trace cals act the same way, they just have different input parameters.  
+This version of trace outputs your message c string to the serial monitor. Then it will optionally hold the process at that point in your code by waiting for an inputted character from the serial port. Typing a return into the serial monitor allows the program to continue execution. All the trace cals act the same way, they just have different input parameters.  
 
 `
 void  trace(char* message,int inNum,bool hold=true);
 `  
+In this version you can pass in a message c string and an integer to be displayed. And, as always a boolean telling whether or not you'd like it to hold at that point in your code.  
 
+`
+void  trace(char* message,char* inStr,bool hold=true);
+`  
+Here we have two message strings. This one comes in handy when doing string processing or formatting. It allows your message along with the second parameter that can be used to pass in the string in question for display.  
 
-
-
-
-				void  trace(char* message,char* inStr,bool hold=true);
