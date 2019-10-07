@@ -227,7 +227,7 @@ Now, to use the mapper? calculate your RPM, and drop it into the mapper to get t
 
 `
 colorObj Map(double inVal);
-'
+'  
 And really that's how easy it is to use. Also notice that we give a 10 RPM spread between green/yellow and between yellow/red? This will be filled by mapping between the two colors. The resulting color can be used for a color display, RGB LED, Neopixel whatever. All the work has been taken care of for you. Give it your input value, pull out the color and hand it off to your display hardware. Done!  
 
 ### Constructors.
