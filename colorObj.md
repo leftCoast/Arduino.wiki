@@ -29,7 +29,7 @@ color16 is a special way to describe a color in 16 bits (2 bytes). You do loose 
 
 `
 colorObj(void)
-`
+`  
 The "I don't care what color, just allocate some room" constructor. Very handy for grabbing a "blank" color to use as a receptacle for building a new color. 
 
 
@@ -63,22 +63,21 @@ The "I don't care what color, just allocate some room" constructor. Very handy f
     #define	LC_YELLOW  	255,255,  0  
 
 
-Yes! I used #define. Hahahaha!!! They said I was crazy. It's THEM that are crazy!
+Yes! I used #define. Hahahaha!!! I use it EVERYWHERE!!!!! They said I was crazy. It's THEM! They're the ones that are crazy!!!!!!!!!
 
-Anyway..
+Ah, err... Well, anyway..
 
-These are a set of handy starting points for building colors. They are #define-ed in a way that they pplug directly into the standard primary constructor. 
+These are a set of handy starting points for building colors. They are #define-ed in a way that they plug directly into the standard primary constructor. And into the setColor() method.
 
-For example:
-
-    colorObj aColor(LC_LIGHT_BLUE);
-
-
+For example:  
+`
+colorObj aColor(LC_LIGHT_BLUE);
+`  
 And now aColor is holding a light blue color.
 
-There are more useful starting points.
+There are more? Of course there's more! More useful starting points.
 
-Many of the color methods have pointers to color Objects as input parameters. Now intead of creating these colors every time there is a prebuilt set that can be used for calls like these.
+Many of the color methods have pointers to color Objects as input parameters. Now, intead of creating new colors every time, there is a prebuilt set that can be used for these kinds of calls.
 
     colorObj red;
     colorObj blue;
@@ -89,26 +88,73 @@ Many of the color methods have pointers to color Objects as input parameters. No
     colorObj magenta;
     colorObj yellow;
 
-For example : aColor.blend(&black,50);
-
-This will blend 50% of the color black to aColor making it just that much darker.
+For example :  
+`
+aColor.blend(&black,50);
+`  
+This will blend 50% of the color black inti aColor making it just that much darker.  
 
 
 ### Other methods..
 
-  virtual	void		setColor(RGBpack* buff);
-  virtual	void		setColor(byte inRed, byte inGreen, byte inBlue);
-  virtual	void		setColor(word color16);
-  virtual	void		setColor(colorObj* inColor);						// Why doesn't this one get confused? Who knows?
-  				word		getColor16(void);
-    
-  				byte		getRed(void);
-  				byte		getGreen(void);
-  				byte		getBlue(void);
-				RGBpack	packColor(void);
-				
-  				colorObj	mixColors(colorObj* mixinColor,byte mixPercent);  // Create a new color by mixing. (Like the old blend)
-  				void		blend(colorObj* mixinColor,byte mixPercent);      // Just blend with myself. Percent 0% -> 100% of new color.
-    
-#ifdef PRINT_COLOR    
-  				void		printRGB(void);
+`
+void setColor(RGBpack* buff);
+`  
+Sets the current color to the color of the passed in RGBpack color.  
+
+`
+void setColor(byte inRed, byte inGreen, byte inBlue);
+`  
+Sets the current color to the color described by the three primary colors.  
+
+`
+void setColor(word color16);
+`  
+Sets the current color to the color described by the compressed 16bit color. If the 16bit color is a "known" color the decompression will be lossless, otherwise it will do the best job it can matching up a color from the inputted data.  
+
+`
+void setColor(colorObj* inColor); // Why doesn't this one get confused? Who knows?
+`  
+Set the current color to the color that is pointed to by the passed in color object pointer.  
+
+`
+word getColor16(void);
+`  
+Create a compressed 16 bit color from the current color object.  
+
+`
+byte getRed(void);
+`  
+Pass back the 8 bit red component of this color object.  
+
+`
+byte getGreen(void);
+`  
+Pass back the 8 bit green component of this color object.  
+
+`
+byte getBlue(void);
+`  
+Pass back the, wait for it, blue component of this color object. I bet you never saw that coming!  
+
+`
+RGBpack packColor(void);
+`  
+Pack the current color into an RGBpack for tight storage.  
+
+`				
+colorObj mixColors(colorObj* mixinColor,byte mixPercent);
+`  
+Creates a new color my mixing the current color with the mix percent of the inputed color.  
+
+`
+void blend(colorObj* mixinColor,byte mixPercent);
+`  
+Blend the mix percent of the inputted color into the current color changing the current color into a new color. This one is probably the most popular call in the entire library. This is also the foundation to color mappers. Color mappers are so insanely handy.. You'll have to sit down and have a coffee break just to get over the amazement!
+ 
+`   
+void printRGB(void);  
+`  
+Sends the information of a color object to the serial monitor. Quite handy but there's a catch. You'll have to use a #define to use it. Why? Because it only exists if PRINT_COLOR is defined.
+
+But not to worry, its only for debugging so you may not ever need to use it.
