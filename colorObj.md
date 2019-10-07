@@ -10,6 +10,7 @@ We're human, we love colors. All sorts of hardware deal with color. Wouldn't it 
 `
 colorObj(RGBpack* buff)
 `
+
 If you look at the memory required to hold a color object, it typically runs at about 8 bytes. This is fine until you want a bunch of them, like with a bitmap. Suddenly you really want this information packed as tightly as possible. RGBpack packs this down to 3 bytes per color (Or pixel). Less than half the memory footprint, with no loss of information. This constructor is for creating a color object from a RGBpack color.  
 
 `
