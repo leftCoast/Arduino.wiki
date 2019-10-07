@@ -6,7 +6,7 @@ There are so many times, when working with code, you want something to blink an 
 
 Well actually, there is one caveat. You have to include a call to idle(); in your loop() method. idle() is what allows things that "run in the background" to run in the background. More on that later.
 
-## Calls and usage:
+### Calls and usage:
 
 Lets have a look at blink's constructor.
 
@@ -24,7 +24,8 @@ inPeriodMs : Total time in milliseconds summing both on and off times in millise
 
 inInverse : If your LED comes on when you ground the LED pin instead of putting power to it, set this to "true".
 
-The other methods..
+
+### The other methods..
 
 `
 void setInverse(bool inInverse)
@@ -33,14 +34,32 @@ void setInverse(bool inInverse)
 This call sets either using power or ground to switch on the LED. Typically this is set in the constructor and the user doesn't ever need to call this implicitly.
 
 `
-void	setLight(bool onOff)
+void setLight(bool onOff)
 `
 
 Turn the LED on or off. Again this is used by the object and not typically called by the user. Its there if you want it. Or if someone wants to override it and do something else.
 
+`
+void setBlink(bool onOff)
+`
 
-	virtual	void	setBlink(bool onOff);			// Start or stop the blinking..
-				bool	blinking();							// We blinking or what?
-				void	setTimes(float inOnMs, float inPeriodMs);	// Want to change the blink?
-	virtual	void	idle(void);							// What to do in our spare time?
+Starts or stops the blinker. This is used quite frequently by the user for turning the blinking on and off.
 
+`
+bool	blinking();
+`
+
+This returns the running state of the blinker. Is it running or not.
+
+
+`
+void setTimes(float inOnMs, float inPeriodMs);
+`
+
+This is used for changing the times of the blinker. Slower, faster, longer shorter. Very handy for dynamic blinking.
+
+`
+void	idle(void)
+`
+
+Because blinker inherits idler it has an idle method. This is where everything happens in the background.
