@@ -1,4 +1,4 @@
-## colorObj
+## colorObj 
 
 ## Abstract:
 
@@ -155,6 +155,50 @@ Blend the mix percent of the inputted color into the current color changing the 
 `   
 void printRGB(void);  
 `  
-Sends the information of a color object to the serial monitor. Quite handy but there's a catch. You'll have to use a #define to use it. Why? Because it only exists if PRINT_COLOR is defined.
+Sends the information of a color object to the serial monitor. Quite handy, but there's a catch. You'll have to use a #define to use it. Why? Because it only exists if PRINT_COLOR is defined.
 
-But not to worry, its only for debugging so you may not ever need to use it.
+But not to worry, its only for debugging so you may not ever need to use it.  
+
+## But there's more!
+
+## colorMapper & colorMultiMap
+
+## Abstract
+
+Solid colors are fun, but you'd have a rough time trying to show a sunset with them. Well, actually solid colors can be pretty boring. People really like color gradients and that's where the colorMapper class comes in.  
+
+Think about a late evening sky where the horizon goes from dark blue to black. A color mapper maps numbers 0..100 to colors color0..color1.  The colors can be -any- two color objects. You pop in any number between 0..100 and it'll pop out the corresponding color between color0..color1. Very handy!  
+
+### Constructors.
+  
+`
+colorMapper(void);
+`  
+The standard "give me a blank color mapper I can use" constructor.  
+
+`
+colorMapper(colorObj* inStart, colorObj* inEnd);
+`  
+The more commonly used color mapper constructor that takes both starting and ending color objects.  
+
+`
+colorMapper(word startC16,word endC16);
+`  
+The seldom used constructor that takes compressed color16 colors as inputs.  
+
+### Other methods..  
+
+`
+void setColors(colorObj* inStart, colorObj* inEnd);
+`  
+This is for setting or changing the endpoint colors of a color mapper.  
+
+`
+colorObj Map(float percent);
+`  
+This is how we make the mapper do its thing. Pass in a number from 0..100 and it will pass back the corresponding color. And yes, you will need to allocate a space to store this new color.  
+
+`
+void printColors(void);
+`  
+Just like in the colorObj class above, there is a way to send the mapper color information to the serial monitor for debugging. And just like the colorObj above you will have to #define PRINT_COLOR for this to exist.
