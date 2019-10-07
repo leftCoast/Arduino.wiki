@@ -202,3 +202,12 @@ This is how we make the mapper do its thing. Pass in a number from 0..100 and it
 void printColors(void);
 `  
 Just like in the colorObj class above, there is a way to send the mapper color information to the serial monitor for debugging. And just like the colorObj above, you will have to #define PRINT_COLOR for this to exist.
+
+
+## And also..
+
+## colorMultiMap  
+
+## Abstract:
+
+The color mapper is a great tool but as a stand alone it is limited. 
