@@ -77,7 +77,7 @@ And now aColor is holding a light blue color.
 
 There are more? Of course there's more! More useful starting points.
 
-Many of the color methods have pointers to color Objects as input parameters. Now, intead of creating new colors every time, there is a prebuilt set that can be used for these kinds of calls.
+Many of the color methods have pointers to color objects as input parameters. Now, intead of creating new colors every time, there is a prebuilt set that can be used for these kinds of calls.
 
     colorObj red;
     colorObj blue;
