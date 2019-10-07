@@ -33,17 +33,17 @@ colorObj(void)
 The "I don't care what color, just allocate some room" constructor. Very handy for grabbing a "blank" color to use as a receptacle for building a new color. 
 
 
-### Starting points.
+### Starting points.  
 
 `
-//								Red,Grn,blu
+//                      Red,Grn,blu  
 #define	LC_BLACK        0,  0,  0  
-#define	LC_CHARCOAL	50, 50, 50  		
+#define	LC_CHARCOAL	50, 50, 50  
 #define	LC_DARK_GREY	140,140,140  
-#define	LC_GREY		185,185,185  		
+#define	LC_GREY		185,185,185  
 #define	LC_LIGHT_GREY	250,250,250  
-#define	LC_WHITE   	255,255,255  
-
+#define	LC_WHITE   	255,255,255    
+  
 #define	LC_RED     	255,  0,  0
 #define	LC_PINK   	255,130,208
 
