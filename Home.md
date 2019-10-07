@@ -1,6 +1,6 @@
-# Seems that this is the All things Arduino page here..
+# My All things Arduino page here..
 
-Lets see.. What would people be looking for when they run across this?
+I really doubt many or anyone will ever read this. But it kinda' feels good to get this all out of my head onto "paper" as it were. So, I pretend someone will, at some point, come and be a little curious. Lets see. What would people be looking for when they run across the Left Coast Arduino toolkit?
 
 ## The Left Coast Arduino toolkit, what is it?
 
