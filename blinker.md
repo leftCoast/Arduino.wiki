@@ -35,29 +35,29 @@ This call sets either using power or ground to switch on the LED. Typically this
 void setLight(bool onOff)
 `
 
-Turn the LED on or off. Again this is used by the object and not typically called by the user. Its there if you want it. Or if someone wants to override it and do something else.
+Turn the LED on or off. Again, this is used by the object and not typically called by the user. Its there if you want it. Or, if someone wants to override it and do something else.
 
 `
 void setBlink(bool onOff)
 `
 
-Starts or stops the blinker. This is used quite frequently by the user for turning the blinking on and off.
+Starts or stops the blinker. Used quite frequently by the user for turning the blinking on and off.
 
 `
 bool	blinking();
 `
 
-This returns the running state of the blinker. Is it running or not.
+Returns the running state of the blinker. Is it running or not?
 
 
 `
-void setTimes(float inOnMs, float inPeriodMs);
+void setTimes(float inOnMs, float inPeriodMs)
 `
 
-This is used for changing the times of the blinker. Slower, faster, longer shorter. Very handy for dynamic blinking.
+Used for changing the times of the blinker. Slower, faster, longer shorter. Very handy for dynamic blinking.
 
 `
 void	idle(void)
 `
 
-Because blinker inherits idler it has an idle method. This is where everything happens in the background.
+Because blinker inherits idler, it has an idle method. This is where everything happens in the background.
