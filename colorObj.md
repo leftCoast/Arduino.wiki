@@ -35,47 +35,80 @@ The "I don't care what color, just allocate some room" constructor. Very handy f
 
 ### Starting points.  
 
-`
-//                      Red,Grn,blu  
-#define	LC_BLACK        0,  0,  0  
-#define	LC_CHARCOAL	50, 50, 50  
-#define	LC_DARK_GREY	140,140,140  
-#define	LC_GREY		185,185,185  
-#define	LC_LIGHT_GREY	250,250,250  
-#define	LC_WHITE   	255,255,255    
-  
-#define	LC_RED     	255,  0,  0
-#define	LC_PINK   	255,130,208
+    //                      Red,Grn,blu  
+    #define	LC_BLACK        0,  0,  0  
+    #define	LC_CHARCOAL	50, 50, 50  
+    #define	LC_DARK_GREY	140,140,140  
+    #define	LC_GREY		185,185,185  
+    #define	LC_LIGHT_GREY	250,250,250  
+    #define	LC_WHITE   	255,255,255    
+      
+    #define	LC_RED     	255,  0,  0
+    #define	LC_PINK   	255,130,208
+    
+    #define	LC_GREEN   	0,255,  0
+    #define	LC_DARK_GREEN    0, 30,  0
+    #define	LC_OLIVE   	30, 30,  1
+    
+    #define	LC_BLUE    	0,  0,255
+    #define	LC_LIGHT_BLUE	164,205,255
+    #define	LC_NAVY   	0,  0, 30
+    
+    #define	LC_PURPLE   	140,  0,255
+    #define	LC_LAVENDER     218,151,255
+    #define	LC_ORANGE   	255,128,  0
+    
+    #define	LC_CYAN    	0,255,255  
+    #define	LC_MAGENTA 	255,  0,255  
+    #define	LC_YELLOW  	255,255,  0  
 
-#define	LC_GREEN   	0,255,  0
-#define	LC_DARK_GREEN    0, 30,  0
-#define	LC_OLIVE   	30, 30,  1
-
-#define	LC_BLUE    	0,  0,255
-#define	LC_LIGHT_BLUE	164,205,255
-#define	LC_NAVY   	0,  0, 30
-
-#define	LC_PURPLE   	140,  0,255
-#define	LC_LAVENDER     218,151,255
-#define	LC_ORANGE   	255,128,  0
-
-#define	LC_CYAN    	0,255,255  
-#define	LC_MAGENTA 	255,  0,255  
-#define	LC_YELLOW  	255,255,  0  
-`
 
 Yes! I used #define. Hahahaha!!! They said I was crazy. It's THEM that are crazy!
 
 Anyway..
 
-These are a set of handy starting points for building colors. They are #defines in a way that they pplug directly into the standard primary constructor. 
+These are a set of handy starting points for building colors. They are #define-ed in a way that they pplug directly into the standard primary constructor. 
 
 For example:
-`
-colorObj aColor(LC_LIGHT_BLUE);
-`
+
+    colorObj aColor(LC_LIGHT_BLUE);
+
 
 And now aColor is holding a light blue color.
 
+There are more useful starting points.
+
+Many of the color methods have pointers to color Objects as input parameters. Now intead of creating these colors every time there is a prebuilt set that can be used for calls like these.
+
+    colorObj red;
+    colorObj blue;
+    colorObj white;
+    colorObj black;
+    colorObj green;
+    colorObj cyan;
+    colorObj magenta;
+    colorObj yellow;
+
+For example : aColor.blend(&black,50);
+
+This will blend 50% of the color black to aColor making it just that much darker.
+
 
 ### Other methods..
+
+  virtual	void		setColor(RGBpack* buff);
+  virtual	void		setColor(byte inRed, byte inGreen, byte inBlue);
+  virtual	void		setColor(word color16);
+  virtual	void		setColor(colorObj* inColor);						// Why doesn't this one get confused? Who knows?
+  				word		getColor16(void);
+    
+  				byte		getRed(void);
+  				byte		getGreen(void);
+  				byte		getBlue(void);
+				RGBpack	packColor(void);
+				
+  				colorObj	mixColors(colorObj* mixinColor,byte mixPercent);  // Create a new color by mixing. (Like the old blend)
+  				void		blend(colorObj* mixinColor,byte mixPercent);      // Just blend with myself. Percent 0% -> 100% of new color.
+    
+#ifdef PRINT_COLOR    
+  				void		printRGB(void);
