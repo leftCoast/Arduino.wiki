@@ -210,4 +210,50 @@ Just like in the colorObj class above, there is a way to send the mapper color i
 
 ## Abstract:
 
-The color mapper is a great tool but as a stand alone it is limited. 
+The color mapper is a great tool. But, as a stand alone it is limited. The colorMultiMap is a far more useful tool. Think about drawing the scale on a tachometer. Say 0..5,000 RMP is fine (green) 5,000..6,500 is ok (Yellow) over 6,500 is bad! (red) A three color gradient. How would you set this up? 
+Grab a colorMultiMap and add in the thee colors end points  0,green  5000,green 5010,yellow 6490,yellow 6500,red.
+
+    colorMultiMap tachMapper;
+
+    tachMapper.addColor(0,&green);
+    tachMapper.addColor(5000,&green);
+    tachMapper.addColor(5010,&yellow);
+    tachMapper.addColor(6490,&yellow);
+    tachMapper.addColor(6500,&red);
+
+Notice there's actually preset starting colors ready for this? Its almost like this is something that has been done before. 
+
+Now, to use the mapper? calculate your RPM, and drop it into the mapper to get the corresponding color.  
+
+`
+colorObj Map(double inVal);
+'
+And really that's how easy it is to use. Also notice that we give a 10 RPM spread between green/yellow and between yellow/red? This will be filled by mapping between the two colors. The resulting color can be used for a color display, RGB LED, Neopixel whatever. All the work has been taken care of for you. Give it your input value, pull out the color and hand it off to your display hardware. Done!  
+
+### Constructors.
+  
+`
+colorMultiMap(void);
+`  
+These is only this one. colorMultiMap objects are created as blanks. The colors are added in after the fact.  
+
+
+### Other methods..  
+
+`
+void addColor(double inX, colorObj* color);
+`  
+Add a color at a numeric point. The number can be anything. Typically you use the units your want to work in. Degrees C, RPM, Moisture.. Whatever you like. The color is what color corresponds to that numeric value. You can add as many value/color pairs as you need by calling this method repeatedly with each set of values.  
+
+`
+void clearMap(void);
+`  
+Clear a color mapper of all value pairs. Used if you want to completely change a color map with a new set of values.  
+
+`
+colorObj Map(double inVal);
+`  
+As in the basic color mapper above, you put in your numeric value and it returns the corresponding color. The big difference here is that the value you input is NOT constrained to 0..100 pecent. It uses the units you choose and can be any value you want.
+
+## NOTE on mappers in general.  
+If you try to map a value that's out of range, its not a big issue. If its larger than the mapping range the mapper will return the value for the largest range. If its smaller than the smallest range, it'll return the value for the smallest range.
