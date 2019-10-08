@@ -6,7 +6,7 @@ What do we have in here today?
 
 [colorObj](https://github.com/leftCoast/Arduino/wiki/colorObj) - Insanely handy and used EVERYWHERE in the library for passing around and manipulating colors.
 
-debug - Basically just an easy way to add Serial.print() trace lines to code. Also can stop the code.
+[debug](https://github.com/leftCoast/Arduino/wiki/debug) - Basically just an easy way to add Serial.print() trace lines to code. Also can stop the code.
 
 idlers - Foundation for all background processing and used heavily.
 
