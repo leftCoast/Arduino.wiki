@@ -7,7 +7,7 @@ When a class inherits form idler, it gets a virtual idle() method that it can fi
 
 There are a couple of caveats to using idlers. First is to add idle(); as the first call on  your main loop() method. This is the call that allows all the idlers to function. The second? The second is to avoid using delay() like the plague! If you call delay() anywhere, you stop EVERYTHING in the entire program! Don't use it.
 
-Actually, if you go further along into these libraries, you will run across litlOS & panels. This is set of classes that implement a multi sketch-swapping with touch screen, OS. litlOS is used for coding handheld devices. This setup has a sleep() method you can call in your main loop()s that acts like delay() leaving everything else running. Just thought I'd toss that in to give you some hope for the future.
+Actually, if you go further along into these libraries, you will run across litlOS & panels. This is set of classes that implement a multi sketch-swapping with touch screen, OS. litlOS is used for running handheld devices. This setup has a sleep() method you can call in your main loop()s that acts like delay() leaving everything else running. Just thought I'd toss that in to give you some hope for the future.
 
 
 ### Constructors.  
@@ -15,14 +15,14 @@ Actually, if you go further along into these libraries, you will run across litl
 `
 idler(void);
 `  
-Idler constructor, no parameters. You don't actually use this except to mix it into your classes to let them run int the background.  
+Idler constructor, no parameters. You don't actually use this except to mix it into your classes to let them run in the background.  
 
 `
 void hookup(void);
 `  
-Links your idler class into the idler queue. This would be something wonderful to put into the idler constructor and not bother the end user with, but.. It relies on the idlers globals and things being already setup. And, there is no way to make this happen after all that, unless the code is already running. So you need to call this in your class in something like a begin() or anything else that's called -after- the constructor.
+Links your idler class into the idler queue. This would be something wonderful to put into the idler constructor and not bother the end user with, but.. It relies on the idlers globals and things being already setup. And, there is no way to make this happen after the globals are set up, unless the code is already running. So you need to call this in your class using something like a begin() or anything else that's called -after- the constructor.
 
-I know, lots of words but the rule is : If a idler class **-can-** be created as a global, it can **NOT** call hookup() in its constructor.  
+I know, lots of words but the rule is : If a idler class **-can-** be created as a global, it can **NOT** call hookup() during its constructor.  
 
 `
 void idle(void);
