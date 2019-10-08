@@ -12,4 +12,27 @@ Actually, if you go further along into these libraries, you will run across litl
 
 ### Constructors.  
 
+`
 idler(void);
+`  
+Idler constructor no parameters. You don't actually use this except to mix it into your classes to let them run int the background.  
+
+`
+void hookup(void);
+`  
+Links your idler class into the idler queue. This would be something wonderful to put into the idler constructor and not bother the end user with, but.. It relies on the idlers globals and things being already setup. And, there is no way to make this happen after all that, unless the code is already running. So you need to call this in your class in something like a begin() or anything else that's called -after- the constructor.
+
+I know, lots of words but the rule is : If a idler class can be created as a global, it can NOT call hookup() in its constructor.  
+
+`
+void idle(void);
+`  
+This is the virtual method you override in your classes to do things while running in the background. Think of it as your own private loop() routine. The watchword here is to be quick, do what you need to get done and exit. No calling of delay()!  
+
+Basically that's all there is to using idlers. Place the idle() call in your main loop() method, inherit idler in your classes and suddenly you'll find you have all sorts of things going on at the same time. Its actually really fun!
+
+Idler was originally intended for doing simple things like blinking an LED without delay kind of stuff. With the incorporation of displays and touch screens, it ended up taking over about 95% of everything going on in the code that I develop now. All of the screen management and UI is run in the background by idler. Filling data buffers from SD drives for running .mp3 hardware, running communication between processors.. I'm so proud of my little idler class, all grown up!
+
+## idlers - with an s  
+
+## Abstract:  
