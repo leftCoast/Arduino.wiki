@@ -31,11 +31,50 @@ This is the virtual method you override in your classes to do things while runni
 
 Basically that's all there is to using idlers. Place the idle() call in your main loop() method, inherit idler in your classes and suddenly you'll find you have all sorts of things going on at the same time. Its actually really fun!
 
-idler was originally intended for doing simple things like blinking an LED without delay kind of stuff. With the incorporation of displays and touch screens, it ended up taking over about 95% of everything going on in the code that I develop. All of the screen management and UI is run in the background by idler. Filling data buffers from SD drives for running .mp3 hardware, managing communication between processors.. I'm so proud of my little idler class, all grown up!
-
 ## idlers - with an s  
 
 ## Abstract:  
-idler & idlers The first one, idler, is the one that is inherited for building new classes. To use the idler functionality, you only need know about the first one. The second one ilders is the one that does the other half of the magic behind the scenes. All of the dirty work, none of the glamor. You can skip this part if you want.  
+idler & idlers The first one, idler, is the one that is inherited for building new classes. To use the idler functionality, you only need know about the first one. The second one, ilders, is the one that does the other half of the magic behind the scenes. All of the dirty work, none of the glamor. You can skip this part if you want.  
 
-What idlers does. Idlers manages a dynamic list of the objects that inherit idler and have called, during runtime, their hookup() methods. Yes, it uses dynamically allocated memory to do this. Get over it!
+What idlers does. Idlers manages a dynamic list of the objects that inherit idler and have called, during runtime, their hookup() methods. Yes, it uses dynamically allocated and memory to do this. Get over it!  
+
+When the function idle() is called in the main loop() method, idlers runs down its list of idler objects and calls each ones idle() method. And that's it. Its amazing to me how something so simple can end up being so incredibly useful. I guess early man probably thought the same thing about knifes.  
+
+## Constructors:  
+
+`
+idlers(void);
+`  
+No parameters, this is not called by the user. It is automatically set up as a global.  
+
+
+## Other methods:  
+
+`
+void idle(void);
+`   
+
+No parameters this is indirectly called by the user through the idle() function called in the main loop() method.  
+
+There are three globals that are set up that work with idlers.  
+
+`
+extern idlers theIdlers;
+`  
+This is the global idlers object. It is the manager for the list of idler objects in the program.  
+
+`
+extern void   idle(void);
+`  
+The global function idle() that the user calls in their main loop();  
+
+`
+extern bool   idling;  
+`  
+A boolean that is set to true while the idlers are being called. Sometimes objects would like to know if they are running in "loop time" or "idle time".
+
+# NOTES on idlers  
+
+idler was originally intended for doing simple things like blinking an LED without delay kind of stuff. With the incorporation of displays and touch screens, it ended up taking over about 95% of everything going on in the code that I develop. All of the screen management and UI is run in the background by idler. Filling data buffers from SD drives for running .mp3 hardware, managing communication between processors.. I'm so proud of my little idler class, all grown up!  
+
+And that's about it for idlers.
