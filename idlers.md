@@ -73,7 +73,7 @@ extern bool   idling;
 `  
 A boolean that is set to true while the idlers are being called. Sometimes objects would like to know if they are running in "loop time" or "idle time".
 
-# NOTES on idlers  
+### NOTES on idlers  
 
 idler was originally intended for doing simple things like blinking an LED without delay kind of stuff. With the incorporation of displays and touch screens, it ended up taking over about 95% of everything going on in the code that I develop. All of the screen management and UI is run in the background by idler. Filling data buffers from SD drives for running .mp3 hardware, managing communication between processors.. I'm so proud of my little idler class, all grown up!  
 
