@@ -1,7 +1,7 @@
 ## Abstract:  
 Dynamic lists of things that grow and shrink as necessary. The fundamental base of so much in computing are lists of some sort.
 
-In the lists library we have here we have two different types of lists. A linked list object with an associated header object to manage it. And, we have a double linked list object that can pretty much self manage. Along with these there is also are stack and queue classes made from these primary classes for you to use. 
+In the lists library we have here we have two different types of lists. A linked list object with an associated header object to manage it. And, a double linked list object that can pretty much self manage. Along with these, there are also stack and queue classes built from these primary classes for you to use. 
 
 ## linkListObj:
 ### Constructor:
