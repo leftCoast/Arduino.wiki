@@ -51,4 +51,3 @@ This method is intended to be inherited and filled in by the user. It needs to b
 bool isLessThan(linkListObj* compObj);
 `
 This method is intended to be inherited and filled in by the user. It needs to be able to return if the current link list object should be considered less than the passed in link list object.
-
