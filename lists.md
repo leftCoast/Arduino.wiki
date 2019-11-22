@@ -20,34 +20,41 @@ No parameters, gives back a linkListObj with a pointer set to NULL. When in a li
 `
 void linkAfter(linkListObj* present);
 `
+
 Given a pointer to a link list object, link yourself into a list after this object.
 
 `
 void linkToEnd(linkListObj* present);
 `
+
 Given any link in a list of link list objects, walk the list to the end then link yourself into the list after the last link list object of this list.
 
 `
 linkListObj* getNext(void);
 `
+
 Return the value of your link list "next" pointer.
 
 `
 void setNext(linkListObj* ptr);
 `
+
 Set the value of your link list "next" pointer.
 
 `
 void deleteTail(void);
 `
+
 Call delete on every link list object linked to you tail. 
 
 `
 bool isGreaterThan(linkListObj* compObj);
 `
+
 This method is intended to be inherited and filled in by the user. It needs to be able to return if the current link list object should be considered greater than the passed in link list object.
 
 `
 bool isLessThan(linkListObj* compObj);
 `
+
 This method is intended to be inherited and filled in by the user. It needs to be able to return if the current link list object should be considered less than the passed in link list object.
