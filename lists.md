@@ -64,25 +64,68 @@ No parameters. Gives back a link list manager object. Remember, link lists can't
 ### Other methods:
 
 `
-virtual void addToTop(linkListObj* newObj);
+void addToTop(linkListObj* newObj);
 `  
 Given a pointer to a link list object, link it into the top of the list.
 
 `
-virtual void addToEnd(linkListObj* newObj);
+void addToEnd(linkListObj* newObj);
 `  
 Given a pointer to a link list object, link it into the end (bottom) of the list.
 
+`
+void unlinkTop(void);
+`  
+This will unlink the top link list object from the list. It does NOT delete this object. So you had better have already have saved off a copy of its address or this will just leak memory.
 
-    virtual void				unlinkTop(void);						// Push off the first one.
-    virtual void         	unlinkObj(linkListObj* oldObj);	// Find it and push it off.
-    virtual	void		 		dumpList(void);						// Call delete on everyone.
-    virtual bool				isEmpty(void);
-    virtual linkListObj*	getFirst(void);
-    virtual linkListObj*	getLast(void);
-    virtual linkListObj*	findMax(linkListObj* present);
-    virtual linkListObj*	findMin(linkListObj* present);
-    virtual	void				sort(bool decending);
+`
+void unlinkObj(linkListObj* oldObj);
+`  
+This will search a list for a lik list Object that's address matches the address passed in. Once it is found, it will unlink this object from the list. Just like unlinkTop() above, it does NOT delete the object. Its up to the caller to keep track of the object and delete it if necessary.
+
+`
+void dumpList(void);
+`  
+This will call delete, freeing the memory, on every link list object in the list. It does NOT delete the list manager itself.
+
+`
+bool isEmpty(void);
+`  
+Returns whether there is any link list object on the list. Returns true if the list is empty.
+
+`
+linkListObj* getFirst(void);
+`  
+Returns the address of the fist link list object on the list. NULL if there is none.
+
+`
+linkListObj* getLast(void);
+`  
+Returns the address of the last link list object on the list. NULL if there is none.
+
+`
+linkListObj* findMax(linkListObj* present);
+`  
+Using the user written isGreaterThan() and/or isLessThan() link list object's methods, returns the greatest link list object on the list. NULL if the list is empty.
+
+`
+linkListObj* findMin(linkListObj* present);
+`  
+Using the user written isGreaterThan() and/or isLessThan() link list object's methods, returns the smallest link list object on the list. NULL if the list is empty.
+
+`
+void sort(bool decending);
+`  
+Using the user written isGreaterThan() and/or isLessThan() link list object's methods, this will sort the list. If the passed in bool decending is true, the list will be sorted in descending order. Else it will be sorted in aescending order.
     
-    		int			 		getCount(void);
-    		linkListObj* 		getByIndex(int index);		
+`
+int getCount(void);
+`  
+Passes back the number of link list object on the list.
+
+`
+linkListObj* getByIndex(int index);
+`  
+Passes back the link list object corresponding to the passed in index. Link lists are indexs like arrays starting at 0. Passes back a NULL if the link list object is not present.
+
+		
