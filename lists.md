@@ -1,5 +1,3 @@
-## lists 
-
 ## Abstract:  
 Dynamic lists of things that grow and shrink as necessary. The fundamental base of so much in computing are lists of some sort.
 
