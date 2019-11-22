@@ -1,7 +1,9 @@
 ## lists 
 
 ## Abstract:  
-Dynamic lists of things that grow and shrink as necessary. The fundamental base of so much in computing are lists of some sort. Our idler code is basically a list of idlers. Multi mappers are lists of mapping objects. Any sort of database is nothing but lists. And GUIs are nothing but lists. Lists and rectangles actually. Basically to get anywhere one needs to get a handle on lists. In the lists library we have here we have two different types of lists. A linked list with a header node to manage it. And we have a double linked list object that can pretty much self manage. Along with these there is also are stack and queue classes made from these primary classes for you to use. 
+Dynamic lists of things that grow and shrink as necessary. The fundamental base of so much in computing are lists of some sort.
+
+In the lists library we have here we have two different types of lists. A linked list object with an associated header object to manage it. And, we have a double linked list object that can pretty much self manage. Along with these there is also are stack and queue classes made from these primary classes for you to use. 
 
 ### Constructors.  
 
