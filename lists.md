@@ -24,7 +24,7 @@ Given a pointer to a link list object, link yourself into a list after this obje
 `
 void linkToEnd(linkListObj* present);
 `  
-Given any link in a list of link list objects, walk the list to the end then link yourself into the list after the last link list object of this list.
+Given any link in a list of link list objects, walk the list to the end. Then, link yourself into the list after the last link list object of this list.
 
 `
 linkListObj* getNext(void);
@@ -39,7 +39,7 @@ Set the value of your link list "next" pointer.
 `
 void deleteTail(void);
 `  
-Call delete on every link list object linked to you tail. 
+Call delete on every link list object that is linked to the current link list object's "next" list pointer. Effectively deleting everything beyond yourself on the list. But not yourself.
 
 `
 bool isGreaterThan(linkListObj* compObj);
