@@ -11,7 +11,6 @@ In the lists library we have here we have two different types of lists. A linked
 `
 linkListObj(void);  
 `
-
 No parameters, gives back a linkListObj with a pointer set to NULL. When in a list, this pointer contains the address of the next node in the list.  
 
 
