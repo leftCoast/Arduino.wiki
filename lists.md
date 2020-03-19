@@ -9,7 +9,7 @@ In this library we have two different types of lists. A linked list class with a
 `
 linkListObj(void);  
 `  
-No parameters, gives back a linkListObj with its "next" pointer set to NULL. When in a list, this pointer contains the address of the next node in the list.  
+No parameters, creates a linkListObj with its "next" pointer set to NULL. When in a list, this pointer contains the address of the next node in the list.  
 
 
 ### Other methods:
@@ -56,7 +56,7 @@ This method is intended to be inherited and filled in by the user. It needs to b
 `
 linkList(void);  
 `  
-No parameters. Gives back a link list manager object. Remember, link lists can't really manage themselves. Why? Because they only can "see" what they are linked to, by their "next" pointers. They have no way to know what is linked to them by other link list object's "next" pointers. In other words; I can see the list below me that I"m pointing at. I have no way of "seeing" what is pointing at me.
+No parameters. Creates a link list manager object. Remember, link lists can't really manage themselves. Why? Because they only can "see" what they are linked to, by their "next" pointers. They have no way to know what is linked to them by other link list object's "next" pointers. In other words; I can see the list below me that I"m pointing at. I have no way of "seeing" what is pointing at me.
 
 
 ### Other methods:
@@ -133,7 +133,7 @@ Passes back the link list object corresponding to the passed in index. Link list
 `
 dblLinkListObj(void);  
 `  
-No parameters. Gives back a double link list object. Both "next" and "previous" pointers are set to NULL.
+No parameters. Creates a double link list object. Both "next" and "previous" pointers are set to NULL.
 
 
 ### Other methods:
@@ -152,42 +152,42 @@ Given a pointer to a double link list object, link yourself before it. This work
 dblLinkListObj*	getFirst(void);
 `  
 
-This, starting at the current double link list object, traverses up the "previous" links to find and return a pointer to the first object on the list. This could possibly be the current node itself.
+This, starting at the current double link list object, traverses up the "previous" links to find and returns a pointer to the first object on the list. This could possibly be the current node itself.
 
 `  
 dblLinkListObj*	getLast(void);
 `  
-This, starting at the current double link list object, traverses down the "next" links to find and return a pointer to the last object on the list. Again, this could possibly be the current node itself.
+This, starting at the current double link list object, traverses down the "next" links to find and returns a pointer to the last object on the list. Again, this could possibly be the current node itself.
 
 `  
 void linkToEnd(dblLinkListObj* present);
 `  
-Given a pointer to any node in a list, link yourself after the last in that chain.
+Given a pointer to any node in a list, this will link the current object after the last node in that list.
 
 `  
 void linkToStart(dblLinkListObj* present);
 `  
-Given a pointer to any node in a list, link yourself before the first node in that chain.
+Given a pointer to any node in a list, this will link the current object before the first node in that list.
 
 `  
 dblLinkListObj*	getTailObj(int index);
 `  
-Hand back a pointer to the "nth" node of our tail. Like an array. Counting at the present note as zero.
+Hand back a pointer to the "nth" node of the current object's tail. Like an array starting count at the current object as zero.
 
 `  
 void unhook(void);
 `  
-This will unhook the current node from a list if it is in one.
+This will unhook the current node from a list, if it is in one.
 
 `  
 void dumpTail(void);
 `  
-Delete all nodes on the list pointed to by the current "next" pointer. In other words, deletes the entire tail leaving the current node as the tail of the list.
+Delete all nodes on the list pointed to by the current "next" pointer. In other words, deletes the entire tail leaving the current node as the tail of the remaining  list.
 
 `  
 void dumpHead(void);
 `  
-Delete all nodes on the list pointed to by the current "pervious" pointer. In other words, deletes the entire head section of the list leaving the current node as the head of the list.
+Delete all nodes on the list pointed to by the current "pervious" pointer. In other words, deletes the entire head section of the list leaving the current node as the head of the remaining list.
 
 `  
 void dumpList(void);
@@ -219,16 +219,15 @@ No parameters. Returns a stack object.
 `
 void push(linkListObj* newObj);
 `  
-"Pushes" a linkListObj object onto the stack object.
+"Pushes" a linkListObj object onto the current stack object.
 
 
 `  
 linkListObj* pop(void);
 `  
-Pops a linkListObj off of a stack object and passed back a pointer to that object. A NULL is passed back if there is no object to pop off the stack.
+Pops a linkListObj off of the current stack object, then returns a pointer to that object. A NULL is returned if there is no object to pop off the stack.
 
 `  
 linkListObj* peek(void);	
 `  
-Passes back a pointer to the object on the top of the stack without unlinking it. Allowing you to have a look without actually changing anything.
-
+Returns a pointer to the object on the top of the stack without unlinking it. Allowing you to have a look without actually changing anything.
