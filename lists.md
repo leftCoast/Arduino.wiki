@@ -151,27 +151,56 @@ Given a pointer to a double link list object, link yourself before it. This work
 `
 dblLinkListObj*	getFirst(void);
 `  
+
 This, starting at the current double link list object, traverses up the "previous" links to find and return a pointer to the first object on the list. This could possibly be the current node itself.
+
 `  
 dblLinkListObj*	getLast(void);
 `  
 This, starting at the current double link list object, traverses down the "next" links to find and return a pointer to the last object on the list. Again, this could possibly be the current node itself.
+
 `  
 void linkToEnd(dblLinkListObj* present);
 `  
 Given a pointer to any node in a list, link yourself after the last in that chain.
+
 `  
 void linkToStart(dblLinkListObj* present);
 `  
-any node in a list, link yourself before the first node in that chain.
-`  
+Given a pointer to any node in a list, link yourself before the first node in that chain.
 
+`  
 dblLinkListObj*	getTailObj(int index);
 `  
-Hand back the "nth" one of our tail. Starting at 0;
-    			void					unhook(void);									// Unhook myself.
-    			void					dumpTail(void);								// Delete entire tail.
-    			void					dumpHead(void);								// Delete entire head section..
-    			void					dumpList(void);								// Dump both head & tail.
-    			int					countTail(void);								// How many nodes long is our tail?
-    			int					countHead(void);								// How many nodes long is our head?
+Hand back a pointer to the "nth" node of our tail. Like an array. Counting at the present note as zero.
+
+`  
+void unhook(void);
+`  
+This will unhook the current node from a list if it is in one.
+
+`  
+
+void dumpTail(void);
+`  
+Delete all nodes on the list pointed to by the current "next" pointer. In other words, deletes the entire tail leaving the current node as the tail of the list.
+
+'
+void dumpHead(void);
+`  
+Delete all nodes on the list pointed to by the current "pervious" pointer. In other words, deletes the entire head section of the list leaving the current node as the head of the list.
+
+'
+void dumpList(void);
+`  
+Deletes everything in the list with the exception of the current node.
+
+`
+int countTail(void);
+`  
+Counts and returns the number of nodes in the list pointed to by our "next" pointer.
+`  
+
+int countHead(void);
+`  
+Counts and returns the number of nodes in the list pointed to by our "next" pointer.
