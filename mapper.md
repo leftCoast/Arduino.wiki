@@ -18,6 +18,7 @@ Now that we have our mapper, we can read analog values and use our mapper object
 float voltageValue = myMapper.Map(analogValue);
 `  
 
+So, if this is such a handy thing, why doesn't the Arduino library have one already? It does! But the Arduino one is all done in integers and doesn't save any of its calculation data between mappings. This version is written to use doubles and does as much of its calculation in the constructor as possible. This is to save time during use. And yes, I know the Arduino can't do doubles. But no one said this is restricted to Arduinos did they? As chips get more powerful more systems will use double precision and this version will automatically use this if its available.  
 
 ## mapper:
 ### Constructor:
@@ -25,9 +26,15 @@ float voltageValue = myMapper.Map(analogValue);
 `
 mapper(void);  
 `  
-No parameters, creates a mapper... 
+No parameters, creates a mapper that maps 0..1 -> 0..1. This is default used when one does not know the domain or range of a mapper at creation time.
 
+`
+mapper(double x1,double x2,double y1,double y2);
+`  
+The standard constructor. The inputted values will range from x1..x2 and these will be mapped to the output range of y1..y2. There are no restrictions on the entered values. A inputted range from high to low can just as easily map to a low to high as a high to low.
 
 ### Other methods:
 
 `
+
+  				
