@@ -180,17 +180,16 @@ void unhook(void);
 This will unhook the current node from a list if it is in one.
 
 `  
-
 void dumpTail(void);
 `  
 Delete all nodes on the list pointed to by the current "next" pointer. In other words, deletes the entire tail leaving the current node as the tail of the list.
 
-'
+`  
 void dumpHead(void);
 `  
 Delete all nodes on the list pointed to by the current "pervious" pointer. In other words, deletes the entire head section of the list leaving the current node as the head of the list.
 
-'
+`  
 void dumpList(void);
 `  
 Deletes everything in the list with the exception of the current node.
@@ -199,8 +198,8 @@ Deletes everything in the list with the exception of the current node.
 int countTail(void);
 `  
 Counts and returns the number of nodes in the list pointed to by our "next" pointer.
-`  
 
+`  
 int countHead(void);
 `  
 Counts and returns the number of nodes in the list pointed to by our "next" pointer.
