@@ -127,3 +127,32 @@ linkListObj* getByIndex(int index);
 Passes back the link list object corresponding to the passed in index. Link lists are indexs like arrays starting at 0. Passes back a NULL if the link list object is not present.
 
 		
+## dblLinkListObj:
+### Constructor:
+
+`
+dblLinkListObj(void);  
+`  
+No parameters. Gives back a double link list object. Both "next" and "previous" pointers are set to NULL.
+
+
+### Other methods:
+
+`
+linkAfter(dblLinkListObj* present);
+`  
+Given a pointer to a double link list object, link yourself after it. This works correctly at both the middle and tail end of a double linked list. NULL pointers are ignored.
+
+
+    			void					linkBefore(dblLinkListObj* present); 	// Given a pointer to a node, link yourself before it.
+    			dblLinkListObj*	getFirst(void);
+    			dblLinkListObj*	getLast(void);
+    			void					linkToEnd(dblLinkListObj* present);		// Given a pointer to a node, link yourself after the last in the chain.
+    			void					linkToStart(dblLinkListObj* present);	// Given a pointer to a node, link yourself before the first in the chain.
+    			dblLinkListObj*	getTailObj(int index);						// Hand back the "nth" one of our tail. Starting at 0;
+    			void					unhook(void);									// Unhook myself.
+    			void					dumpTail(void);								// Delete entire tail.
+    			void					dumpHead(void);								// Delete entire head section..
+    			void					dumpList(void);								// Dump both head & tail.
+    			int					countTail(void);								// How many nodes long is our tail?
+    			int					countHead(void);								// How many nodes long is our head?
