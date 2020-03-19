@@ -211,7 +211,7 @@ Counts and returns the number of nodes in the list pointed to by our "previous" 
 `
 stack(void);  
 `  
-No parameters. Gives back a stack object.
+No parameters. Returns a stack object.
 
 
 ### Other methods:
