@@ -142,22 +142,31 @@ No parameters. Gives back a double link list object. Both "next" and "previous" 
 void linkAfter(dblLinkListObj* present);
 `  
 Given a pointer to a double link list object, link yourself after it. This works correctly at both the middle and tail end of a double linked list. NULL pointers are ignored.
-
-`
+`  
 void linkBefore(dblLinkListObj* present);
-`
+`  
 Given a pointer to a double link list object, link yourself before it. This works correctly at both the middle and tail end of a double linked list. NULL pointers are ignored.
-
-`
+`  
 dblLinkListObj*	getFirst(void);
-`
-This, starting at the current double link list object, traverses up the "previous" links to find and return a pointer to the first object on the list.
-`
+`  
+This, starting at the current double link list object, traverses up the "previous" links to find and return a pointer to the first object on the list. This could possibly be the current node itself.
+`  
+dblLinkListObj*	getLast(void);
+`  
+This, starting at the current double link list object, traverses down the "next" links to find and return a pointer to the last object on the list. Again, this could possibly be the current node itself.
+`  
+void linkToEnd(dblLinkListObj* present);
+`  
+Given a pointer to any node in a list, link yourself after the last in that chain.
+`  
+void linkToStart(dblLinkListObj* present);
+`  
+any node in a list, link yourself before the first node in that chain.
+`  
 
-    			dblLinkListObj*	getLast(void);
-    			void					linkToEnd(dblLinkListObj* present);		// Given a pointer to a node, link yourself after the last in the chain.
-    			void					linkToStart(dblLinkListObj* present);	// Given a pointer to a node, link yourself before the first in the chain.
-    			dblLinkListObj*	getTailObj(int index);						// Hand back the "nth" one of our tail. Starting at 0;
+dblLinkListObj*	getTailObj(int index);
+`  
+Hand back the "nth" one of our tail. Starting at 0;
     			void					unhook(void);									// Unhook myself.
     			void					dumpTail(void);								// Delete entire tail.
     			void					dumpHead(void);								// Delete entire head section..
