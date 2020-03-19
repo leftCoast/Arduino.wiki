@@ -7,10 +7,12 @@ Low voltage - corresponding analog value, analogA.
 High voltage - corresponding analog value, analogB.
   
 From this we plug all four into a mapper object.  
+
 `
 mapper myMapper(analogA, analogB,lowVoltage,highVoltage);
 `  
-Now that we have our mapper, we can read analog values and use our mapper object to read off actual calculated voltages.
+
+Now that we have our mapper, we can read analog values and use our mapper object to calculate our voltage values.
 
 ## linkListObj:
 ### Constructor:
