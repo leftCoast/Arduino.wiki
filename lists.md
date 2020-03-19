@@ -80,7 +80,7 @@ This will unlink the top link list object from the list. It does NOT delete this
 void unlinkObj(linkListObj* oldObj);
 `  
 This will search a list for a lik list Object that's address matches the address passed in. Once it is found, it will unlink this object from the list. Just like unlinkTop() above, it does NOT delete the object. Its up to the caller to keep track of the object and delete it if necessary.
-
+link
 `
 void dumpList(void);
 `  
@@ -112,7 +112,7 @@ linkListObj* findMin(linkListObj* present);
 Using the user written isGreaterThan() and/or isLessThan() link list object's methods, returns the smallest link list object on the list. NULL if the list is empty.
 
 `
-void sort(bool decending);
+void sort(bool decending);  //NOTE This needs to be changed to descending
 `  
 Using the user written isGreaterThan() and/or isLessThan() link list object's methods, this will sort the list. If the passed in bool decending is true, the list will be sorted in descending order. Else it will be sorted in aescending order.
     
@@ -202,4 +202,4 @@ Counts and returns the number of nodes in the list pointed to by our "next" poin
 `  
 int countHead(void);
 `  
-Counts and returns the number of nodes in the list pointed to by our "next" pointer.
+Counts and returns the number of nodes in the list pointed to by our "previous" pointer.
