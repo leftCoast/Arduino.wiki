@@ -10,7 +10,7 @@ What do we have in here today?
 
 [idlers](https://github.com/leftCoast/Arduino/wiki/idlers) - Foundation for all background processing and used heavily.
 
-lists - Dynamic linked lists. Most everything in the library uses these.
+[lists](https://github.com/leftCoast/Arduino/wiki/lists) - Dynamic linked lists. Most everything in the library uses these.
 
 mapper - Liner mapping functions. Set A goes from a-Start..a-End maps to set B b-Start..b-End. This is all done in floats.
 
