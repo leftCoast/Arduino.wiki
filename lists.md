@@ -146,10 +146,11 @@ Given a pointer to a double link list object, link yourself after it. This works
 `
 void linkBefore(dblLinkListObj* present);
 `
-Given a pointer to a node, link yourself before it.
+Given a pointer to a double link list object, link yourself before it. This works correctly at both the middle and tail end of a double linked list. NULL pointers are ignored.
+
 `
 
-    			dblLinkListObj*	getFirst(void);
+dblLinkListObj*	getFirst(void);
     			dblLinkListObj*	getLast(void);
     			void					linkToEnd(dblLinkListObj* present);		// Given a pointer to a node, link yourself after the last in the chain.
     			void					linkToStart(dblLinkListObj* present);	// Given a pointer to a node, link yourself before the first in the chain.
