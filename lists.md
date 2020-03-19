@@ -9,7 +9,7 @@ In this library we have two different types of lists. A linked list class with a
 `
 linkListObj(void);  
 `  
-No parameters, gives back a linkListObj with a pointer set to NULL. When in a list, this pointer contains the address of the next node in the list.  
+No parameters, gives back a linkListObj with its "next" pointer set to NULL. When in a list, this pointer contains the address of the next node in the list.  
 
 
 ### Other methods:
