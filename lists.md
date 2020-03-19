@@ -56,7 +56,7 @@ This method is intended to be inherited and filled in by the user. It needs to b
 `
 linkList(void);  
 `  
-No parameters. Gives back a link list manager object. Remember, link lists can't really manage themselves. Why? Because they only can "see" what they are linked to, by their "next" pointers. They have no way to know what is linked to them by other link list object's "next" pointers. In other words; I can see the list below me that I"m pointing at. I can't see the list above me that is pointing at me.
+No parameters. Gives back a link list manager object. Remember, link lists can't really manage themselves. Why? Because they only can "see" what they are linked to, by their "next" pointers. They have no way to know what is linked to them by other link list object's "next" pointers. In other words; I can see the list below me that I"m pointing at. I have no way of "seeing" whaat is pointing at me.
 
 
 ### Other methods:
