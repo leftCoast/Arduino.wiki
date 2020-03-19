@@ -3,6 +3,7 @@ Dynamic lists of things that grow and shrink as necessary. The fundamental base 
 
 In this library we have two different types of lists. A linked list class with an associated header class to manage it. And, a double linked list class that can pretty much self manage. Along with these are stack and queue classes built from these primary classes for you to use. 
 
+
 ## linkListObj:
 ### Constructor:
 
@@ -126,6 +127,7 @@ linkListObj* getByIndex(int index);
 `  
 Passes back the link list object corresponding to the passed in index. Link lists are indexs like arrays starting at 0. Passes back a NULL if the link list object is not present.
 
+
 		
 ## dblLinkListObj:
 ### Constructor:
@@ -133,7 +135,7 @@ Passes back the link list object corresponding to the passed in index. Link list
 `
 dblLinkListObj(void);  
 `  
-No parameters. Creates a double link list object. Both "next" and "previous" pointers are set to NULL.
+No parameters. Creates a double link list object. Both "next" and "previous" pointers are set to NULL. When in a list, these pointers contains the address of the next and previous nodes in our list.
 
 
 ### Other methods:
