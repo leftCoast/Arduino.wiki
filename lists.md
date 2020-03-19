@@ -203,3 +203,32 @@ Counts and returns the number of nodes in the list pointed to by our "next" poin
 int countHead(void);
 `  
 Counts and returns the number of nodes in the list pointed to by our "previous" pointer.
+
+
+## stack:
+### Constructor:
+
+`
+stack(void);  
+`  
+No parameters. Gives back a stack object.
+
+
+### Other methods:
+
+`
+void push(linkListObj* newObj);
+`  
+"Pushes" a linkListObj object onto the stack object.
+
+
+`  
+linkListObj* pop(void);
+`  
+Pops a linkListObj off of a stack object and passed back a pointer to that object. A NULL is passed back if there is no object to pop off the stack.
+
+`  
+linkListObj* peek(void);	
+`  
+Passes back a pointer to the object on the top of the stack without unlinking it. Allowing you to have a look without actually changing anything.
+
