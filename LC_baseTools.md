@@ -12,7 +12,7 @@ What do we have in here today?
 
 [lists](https://github.com/leftCoast/Arduino/wiki/lists) - Dynamic linked lists. Most everything in the library uses these.
 
-mapper - Liner mapping functions. Set A goes from a-Start..a-End maps to set B b-Start..b-End. This is all done in floats.
+[mapper](https://github.com/leftCoast/Arduino/wiki/mapper) - Liner mapping functions. Set A goes from a-Start..a-End maps to set B b-Start..b-End. This is all done in floats.
 
 mechButton - Button code with debounce. Developed for the doorbell. 
 
