@@ -8,7 +8,7 @@ What do we have in here today?
 
 [debug](https://github.com/leftCoast/Arduino/wiki/debug) - Basically just an easy way to add Serial.print() trace lines to code. Also can stop the code.
 
-idlers - Foundation for all background processing and used heavily.
+[idlers](https://github.com/leftCoast/Arduino/wiki/idlers) - Foundation for all background processing and used heavily.
 
 lists - Dynamic linked lists. Most everything in the library uses these.
 
