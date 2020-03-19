@@ -208,6 +208,8 @@ Counts and returns the number of nodes in the list pointed to by our "previous" 
 
 
 ## stack:
+First in first out list of objects.
+
 ### Constructor:
 
 `
@@ -233,3 +235,33 @@ Pops a linkListObj off of the current stack object, then returns a pointer to th
 linkListObj* peek(void);	
 `  
 Returns a pointer to the object on the top of the stack without unlinking it. Allowing you to have a look without actually changing anything.
+
+
+## queue:
+First in first out list of objects.
+
+### Constructor:
+
+`
+queue(void);  
+`  
+No parameters. Returns a queue object.
+
+
+### Other methods:
+
+`
+void push(linkListObj* newObj);
+`  
+"Pushes" a linkListObj object onto the current queue object.
+
+
+`  
+linkListObj* pop(void);
+`  
+Pops a linkListObj off of the current queue object, then returns a pointer to that object. A NULL is returned if there is no object to pop off the queue.
+
+`  
+linkListObj* peek(void);	
+`  
+Returns a pointer to the object on the top of the queue without unlinking it. Allowing you to have a look without actually changing anything.
