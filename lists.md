@@ -208,7 +208,7 @@ Counts and returns the number of nodes in the list pointed to by our "previous" 
 
 
 ## stack:
-First in first out list of objects.
+FIRST in LAST out list of objects.
 
 ### Constructor:
 
@@ -238,7 +238,7 @@ Returns a pointer to the object on the top of the stack without unlinking it. Al
 
 
 ## queue:
-First in first out list of objects.
+FIRST in FIRST out list of objects.
 
 ### Constructor:
 
