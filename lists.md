@@ -139,12 +139,16 @@ No parameters. Gives back a double link list object. Both "next" and "previous" 
 ### Other methods:
 
 `
-linkAfter(dblLinkListObj* present);
+void linkAfter(dblLinkListObj* present);
 `  
 Given a pointer to a double link list object, link yourself after it. This works correctly at both the middle and tail end of a double linked list. NULL pointers are ignored.
 
+`
+void linkBefore(dblLinkListObj* present);
+`
+Given a pointer to a node, link yourself before it.
+`
 
-    			void					linkBefore(dblLinkListObj* present); 	// Given a pointer to a node, link yourself before it.
     			dblLinkListObj*	getFirst(void);
     			dblLinkListObj*	getLast(void);
     			void					linkToEnd(dblLinkListObj* present);		// Given a pointer to a node, link yourself after the last in the chain.
