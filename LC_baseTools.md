@@ -14,7 +14,7 @@ What do we have in here today?
 
 [mapper](https://github.com/leftCoast/Arduino/wiki/mapper) - Liner mapping functions. Set A goes from a-Start..a-End maps to set B b-Start..b-End. This is all done in floats.
 
-mechButton - Button code with debounce. Developed for the doorbell. 
+mechButton - Button code with debounce. Developed for the doorbell. (not ready for prime time)
 
 multiMap - Non-liner mapping functions. Set A goes from a-0..a-n maps to set B B-Start..B-End. This is also all done in floats.
 
