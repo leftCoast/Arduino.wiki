@@ -47,8 +47,11 @@ Used internally to set the values of the ranges. Can also be used to change the 
 
 `
 double getSlope(void);  
+
 double getMinX(void);  
+
 double getMaxX(void);  
+
 double getIntercept(void);
 `  
 These next four are seldom used. Seeing that this is a liner mapper, it calculates the formula of a line : y=mx+b, or y = slope * x + y intercept. If you are interested, you can see what these different values are by calling these methods.  
