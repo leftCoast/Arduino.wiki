@@ -47,13 +47,13 @@ Used internally to set the values of the ranges. Can also be used to change the 
 
 `  
 double getSlope(void);
-`
+`  
 `
 double getMinX(void);
-`
+`  
 `
 double getMaxX(void);
-`
+`  
 `
 double getIntercept(void);
 `  
