@@ -31,7 +31,7 @@ No parameters, creates a mapper that maps 0..1 -> 0..1. This is default used whe
 `
 mapper(double x1,double x2,double y1,double y2);
 `  
-The standard constructor. The inputted values will range from x1..x2 and these will be mapped to the output range of y1..y2. There are no restrictions on the entered values. A inputted range from high to low can just as easily map to a low to high as a high to low.
+The standard constructor. The inputted values will range from x1..x2 and these will be mapped to the output range of y1..y2. There are no restrictions on the entered values. An inputted range from high to low can just as easily map to a low to high as a high to low.
 
 ### Other methods:
 
