@@ -40,13 +40,23 @@ double	Map(double inNum);
 `  
 Maps a inputted value to its resultant mapped value. If the inputed value is below the programmed range, then the lower programmed range is use instead. Also, if the inputted value is greater than the programmed range, the greater programmed range is used.  
 
+`
+void setValues(double x1,double x2,double y1,double y2);
+`  
+Used internally to set the values of the ranges. Can also be used to change the ranges of a mapper.  
 
+`
+double getSlope(void);
+double getMinX(void);
+double getMaxX(void);
+double getIntercept(void);
+`  
+These next four are seldom used. Seeing that this is a liner mapper, it calculates the formula of a line : y=mx+b, or y = slope * x + y intercept. If you are interested, you can see what these different values are by calling these methods.  
 
-  				// This stuff is for using the mapper as a liner calculator.
-  				void		setValues(double x1,double x2,double y1,double y2);
-  				double	getSlope(void);
-  				double	getMinX(void);
-  				double	getMaxX(void);
-  				double	getIntercept(void);
-  				//void   printMap(void);      // For debugging.
+`
+void printMap(void);
+`  
+Used for printing the information of a mapper to the serial port of an Arduino. Typically only used for debugging and the last time I checkedm it was commented out in the source code.
+
+And that pretty much sums it up for liner mappers..
   				
