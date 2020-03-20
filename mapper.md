@@ -45,12 +45,12 @@ void setValues(double x1,double x2,double y1,double y2);
 `  
 Used internally to set the values of the ranges. Can also be used to change the ranges of a mapper.  
 
-`
-double getSlope(void);  
+`  
+double getSlope(void);
 
-double getMinX(void);  
+double getMinX(void);
 
-double getMaxX(void);  
+double getMaxX(void);
 
 double getIntercept(void);
 `  
