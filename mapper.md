@@ -38,7 +38,7 @@ The standard constructor. The inputted values will range from x1..x2 and these w
 `
 double	Map(double inNum);
 `  
-Maps a inputted value to its resultant mapped value. If the inputed value is below the programmed range, then the lower programmed range is use instead. Also, if the inputted value is greater than the programmed range, the greater programmed range is used.  
+Maps a inputted value to its resultant mapped value. If the inputed value is below the programmed range, then the lower programmed range is used instead. Also, if the inputted value is greater than the programmed range, the greater programmed range is used.  
 
 `
 void setValues(double x1,double x2,double y1,double y2);
