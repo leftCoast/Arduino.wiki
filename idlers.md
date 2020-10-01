@@ -32,7 +32,7 @@ Basically that's all there is to using idlers. Place the idle() call in your mai
 `
 void sleep(int ms);
 `  
-This is the method you can use in your main loop() instead of delay(). Unlike delay, everything stays running. Its just the main loop() that holds at a point until the time has expired.  
+This is the method you can use in your main loop() instead of delay(). Unlike delay(), everything stays running. Its just the main loop() that holds at a point until the time has expired.  
 
 ## idlers - with an s  
 
