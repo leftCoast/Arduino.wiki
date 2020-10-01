@@ -27,13 +27,13 @@ void idle(void);
 `  
 This is the virtual method you override in your classes to do things while running in the background. Think of it as your own private loop() routine. The watchword here is to be quick, do what you need to do then exit. No calling of delay()!  
 
-Basically that's all there is to using idlers. Place the idle() call in your main loop() method, inherit idler in your classes and suddenly you'll find you have all sorts of things going on at the same time. Its actually really fun!  
-
 `
 void sleep(int ms);
 `  
 This is the method you can use in your main loop() instead of delay(). Unlike delay(), everything stays running. Its just the main loop() that holds at a point until the time has expired.  
+  
 
+Basically that's all there is to using idlers. Place the idle() call in your main loop() method, inherit idler in your classes and suddenly you'll find you have all sorts of things going on at the same time. Its actually really fun!
 ## idlers - with an s  
 
 ## Abstract:  
