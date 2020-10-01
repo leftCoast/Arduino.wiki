@@ -29,6 +29,10 @@ This is the virtual method you override in your classes to do things while runni
 
 Basically that's all there is to using idlers. Place the idle() call in your main loop() method, inherit idler in your classes and suddenly you'll find you have all sorts of things going on at the same time. Its actually really fun!
 
+void sleep(int ms);
+`  
+This is the method you can use in your main loop() instead of delay(). Unlike delay, everything stays running. Its just the main loop() that holds at a point until the time has expired.
+
 ## idlers - with an s  
 
 ## Abstract:  
