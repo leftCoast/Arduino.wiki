@@ -5,9 +5,7 @@ Many times when coding you want something to "Just run by itself". Have an LED b
 
 When a class inherits form idler, it gets a virtual idle() method that it can fill in with what it want's to do during "idle time". Its like getting it's own little piece of the main loop() to use for itself.
 
-There are a couple of caveats to using idlers. First is to add idle(); as the first call on  your main loop() method. This is the call that allows all the idlers to function. The second? The second is to avoid using delay() like the plague! If you call delay() anywhere, you stop EVERYTHING in the entire program! Don't use it.
-
-Actually, if you go further along into these libraries, you will run across litlOS & panels. This is set of classes that implement a multi sketch-swapping with touch screen, OS. litlOS is used for running handheld devices. This setup has a sleep() method you can call in your main loop()s that acts like delay() leaving everything else running. Just thought I'd toss that in to give you some hope for the future.
+There are a couple of caveats to using idlers. First is to add idle(); as the first call on  your main loop() method. This is the call that allows all the idlers to function. The second? The second is to avoid using delay() like the plague! If you call delay() anywhere, you stop EVERYTHING in the entire program! Don't use it. What to do? No worries. Idler gives you a sleep() method you can call in your main loop() that acts like delay(). Except it leaves everything else running. Won't have any effect when called in while running in the background.
 
 
 ### Constructors.  
